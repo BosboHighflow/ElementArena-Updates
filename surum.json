@@ -1,6 +1,1 @@
-{
-  "version": 5,
-  "file": "ElementArena-v5.pck",
-  "sha256": "635ea6fc537b43759f97290d2c9b8fbbd87f2010d745f3adab9a0dc9eb6ad0a8",
-  "notes": "Vuruş hissi, skill göstergeleri ve ölüm ekranı düzeltmesi."
-}
+{"version":6,"file":"ElementArena-v6.pck","sha256":"4c32511788022149a7ce4dce768d90417ea625528c6c5fa3a59e2c7b6ce0e88c","notes":"Büyük arena, 12 yeni skill, skil seçimi, kombolar, sınırlı temel saldırı."}
