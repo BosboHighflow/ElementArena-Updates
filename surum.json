@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "file": "ElementArena-v4.pck",
-  "sha256": "be5f579a9f31fa1413f408e593afcccb0732f60d6271b75efd50e2a8e3717cef",
-  "notes": "Yeni karakterler, animasyonlar, efektler ve arena (8 MB)."
+  "version": 5,
+  "file": "ElementArena-v5.pck",
+  "sha256": "635ea6fc537b43759f97290d2c9b8fbbd87f2010d745f3adab9a0dc9eb6ad0a8",
+  "notes": "Vuruş hissi, skill göstergeleri ve ölüm ekranı düzeltmesi."
 }
