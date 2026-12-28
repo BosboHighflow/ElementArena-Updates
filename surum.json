@@ -1,1 +1,1 @@
-{"version":53,"file":"ElementArena-v53.pck","sha256":"bf1983d30bef7698d19f9228a46a83fba6b23d9dda8ead4cdfab6384312b109d","notes":"Ana menüde karakter top sektiriyor, elementi etrafında dönüyor ve ara sıra güç gösteriyor; golden sonra santrada büyük 3-2-1 ve SKİLLER HAZIR yazısı."}
+{"version":54,"file":"ElementArena-v54.pck","sha256":"aa3e673051b16254d27e4a32e0c382e52c7db789f52f3626d252c1baf5cee5e5","notes":"Menü ve oda ekranı artık kayıyor, BAŞLA düğmesi hep altta görünüyor. C ile kayma artık eğitim ve dövüşte de animasyonlu; 1. şahısta bacaklar ve toz görünüyor."}
