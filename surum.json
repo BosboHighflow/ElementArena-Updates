@@ -1,1 +1,1 @@
-{"version":59,"file":"ElementArena-v59.pck","sha256":"0bf1a243398e9ee6976f68172508bae8ca8e80cbeffc233864ab105fceab01dd","notes":"Skil tanıtımları: önce ne yapar, sonra nasıl karşılanır"}
+{"version":60,"file":"ElementArena-v60.pck","sha256":"3d8fa907685f1224b01af97306d2d4c2e8a579102bfbee5275f249307ac0d762","notes":"Skil tanıtımları yenilendi: her skilde özellik, kombo, birkaç karşılama yolu ve topa etkisi sırayla oynar. Küçük Güneş gibi patlayan atışlar yere çarpınca artık patlama hasarı veriyor."}
