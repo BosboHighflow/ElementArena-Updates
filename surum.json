@@ -1,1 +1,1 @@
-{"version":76,"file":"ElementArena-v76.pck","sha256":"4a6c815ecdd5e385708eb6572f53c482fe7e7388878dec82a25f0f02fade8cd1","notes":"Kafayı çevirirken kare düşmesi için: sahadaki sabit parçalar birleştirildi, saha maç başında önceden hazırlanıyor."}
+{"version":77,"file":"ElementArena-v77.pck","sha256":"2371d9c6802f15aa2347c527d0f8d78063aac54b49d4147471dca226c0800452","notes":"Oyun yeni motora taşınıyor: fare oynatınca kare düşmesi düzeliyor. Güncelle, sonra ekrandaki tek tuşa bas (yaklaşık 50 MB)."}
